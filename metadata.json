@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Brasserie — Restaurant Management System",
+  "description": "Full-stack restaurant operations, customer ordering, POS, kitchen display system, inventory, staff RBAC, and financial analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
